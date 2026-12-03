@@ -3,6 +3,9 @@
 BREAKING CHANGES:
  * fingerprint: Report the `power` fingerprint and both `Power usage` values in milliwatts (`mW`), preserving sub-watt precision. Consumers expecting watts must convert units. [[GH-118](https://github.com/hashicorp/nomad-device-nvidia/pull/118)]
 
+SECURITY:
+ * deps: Update `golang.org/x/net` to v0.62.0 (CVE-2026-97045, CVE-2026-78661) [[GH-127](https://github.com/hashicorp/nomad-device-nvidia/pull/127)]
+
 IMPROVEMENTS:
  * build: Build for arm64 architectures [[GH-86](https://github.com/hashicorp/nomad-device-nvidia/pull/86)]
  * build: Updated Nomad to 2.0.7 [[GH-122](https://github.com/hashicorp/nomad-device-nvidia/pull/122)]
